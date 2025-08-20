@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Parol bilan himoyalangan matn</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; margin-top: 100px; }
+    #result { margin-top: 20px; font-size: 20px; font-weight: bold; display: none; }
+    #error { margin-top: 20px; color: red; display: none; }
+  </style>
+</head>
+<body>
+  <h2>Matnni ko‘rish uchun parol kiriting</h2>
+  <input type="password" id="password" placeholder="Parol">
+  <button onclick="checkPassword()">Kirish</button>
+
+  <div id="result">mirzo ulug'bek</div>
+  <div id="error">❌ Noto‘g‘ri parol!</div>
+
+  <script>
+    function checkPassword() {
+      const parol = document.getElementById("password").value;
+      if (parol === "salom11") {
+        document.getElementById("result").style.display = "block";
+        document.getElementById("error").style.display = "none";
+      } else {
+        document.getElementById("error").style.display = "block";
+        document.getElementById("result").style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>
